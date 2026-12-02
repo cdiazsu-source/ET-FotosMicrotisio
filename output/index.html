@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisión de fotos · UIFCE</title>
+<style>
+:root{--navy:#042361;--primary:#4574B9;--text:#525C76;--ok:#0F7A55;--ok-soft:#DDF4EA;--warn:#8A5A00;--warn-soft:#FFF4CC;--bad:#B42318;--bad-soft:#FDE8E5}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,Segoe UI,sans-serif;color:var(--text);background:#f4f6fa}
+header{background:var(--navy);color:#fff;padding:20px 28px}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.8;font-size:.9rem}
+.bar{display:flex;gap:12px;align-items:center;padding:14px 28px;flex-wrap:wrap}
+.bar label{display:flex;gap:6px;align-items:center;cursor:pointer}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;padding:0 28px 40px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #0002}
+.card img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#ddd}
+.info{padding:12px 14px}.info b{display:block;color:var(--navy)}.info small{display:block}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.78rem;font-weight:600;margin-top:6px}
+.OK{background:var(--ok-soft);color:var(--ok)}.REVISAR{background:var(--warn-soft);color:var(--warn)}.ERROR{background:var(--bad-soft);color:var(--bad)}
+.note{color:var(--warn);font-size:.82rem;margin-top:4px}
+</style></head><body>
+<header><h1>Fotos del equipo UIFCE · revisión de encuadre</h1><p id="sum"></p></header>
+<div class="bar"><label><input type="checkbox" id="box"> Ver original con caja de recorte</label></div>
+<main id="grid"></main>
+<script>
+function parseCSV(t){t=t.replace(/^﻿/,'');const rows=[];let r=[],c='',q=false;
+for(let i=0;i<t.length;i++){const ch=t[i];
+ if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}
+ else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}
+ else if(ch=='\n'){r.push(c);rows.push(r);r=[];c=''}else if(ch!='\r')c+=ch}
+if(c||r.length){r.push(c);rows.push(r)}
+const h=rows.shift();return rows.filter(x=>x.length==h.length).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])))}
+let data=[];
+function render(){const box=document.getElementById('box').checked;
+ grid.innerHTML=data.map(d=>`<div class="card"><img src="${box?'revision/':'fotos_web/'}${encodeURIComponent(d.final)}" alt="${d.nombre}">
+ <div class="info"><b>${d.nombre||'(sin asignar)'}</b><small>Área: ${d.area||'—'}</small>
+ <small>${d.final} · ${d.dimensiones} · ${d.peso_mb} MB</small>
+ <span class="tag ${d.estado}">${d.estado}</span>${d.notas?`<div class="note">${d.notas}</div>`:''}</div></div>`).join('')}
+fetch('mapeo_fotos.csv',{cache:'no-store'}).then(r=>r.text()).then(t=>{data=parseCSV(t);
+ const rev=data.filter(d=>d.estado!='OK').length;
+ sum.textContent=`${data.length} fotos procesadas · ${rev} por revisar · JPG 3:4, ≤ 4.5 MB`;render()});
+box.onchange=render;
+</script></body></html>

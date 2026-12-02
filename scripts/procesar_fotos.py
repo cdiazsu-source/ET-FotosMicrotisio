@@ -20,7 +20,8 @@ import cv2
 import numpy as np
 from PIL import Image, ImageOps
 
-EXTS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff", ".heic"}
+RAW_EXTS = {".nef", ".cr2", ".cr3", ".arw", ".dng", ".raf", ".rw2", ".orf"}
+EXTS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff", ".heic"} | RAW_EXTS
 MAX_BYTES = int(4.5 * 1024 * 1024)
 # Geometría del encuadre (proporciones respecto al ancho del rostro detectado)
 CROP_W_FACTOR = 2.6      # ancho del recorte = 2.6 x ancho del rostro
@@ -53,8 +54,35 @@ def match_person(stem, roster):
     return best, ""
 
 
+def raw_embedded_jpeg(path):
+    """RAW (NEF, CR2, ARW...): extrae el JPEG de mayor resolución que la cámara incrusta.
+    Pure Python (sin rawpy, que algunas políticas de Windows bloquean)."""
+    data = Path(path).read_bytes()
+    orient = None
+    try:
+        orient = Image.open(io.BytesIO(data)).getexif().get(274)
+    except Exception:
+        pass
+    best = None
+    for m in re.finditer(rb"\xff\xd8\xff", data):
+        try:
+            im = Image.open(io.BytesIO(data[m.start():]))
+            im.load()
+        except Exception:
+            continue
+        if best is None or im.width * im.height > best.width * best.height:
+            best = im
+    if best is None:
+        raise ValueError("RAW sin JPEG incrustado")
+    if not best.getexif().get(274) and orient and orient != 1:
+        ex = best.getexif()
+        ex[274] = orient
+        best.info["exif"] = ex.tobytes()
+    return best
+
+
 def open_image(path):
-    img = Image.open(path)
+    img = raw_embedded_jpeg(path) if Path(path).suffix.lower() in RAW_EXTS else Image.open(path)
     img = ImageOps.exif_transpose(img)
     if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
         img = img.convert("RGBA")

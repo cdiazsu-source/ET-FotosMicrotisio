@@ -2,3 +2,5 @@
 __pycache__/
 # Fotos originales con datos personales: no se versionan
 input/
+output/revision/
+output/contacto.jpg
