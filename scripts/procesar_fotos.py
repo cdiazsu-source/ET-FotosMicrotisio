@@ -18,7 +18,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 
 RAW_EXTS = {".nef", ".cr2", ".cr3", ".arw", ".dng", ".raf", ".rw2", ".orf"}
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff", ".heic"} | RAW_EXTS
@@ -219,7 +219,15 @@ def main():
             notes.append(f"resolución baja ({crop.width}px de ancho útil)")
             if status == "OK":
                 status = "REVISAR"
-        crop = crop.resize((out_w, out_h), Image.LANCZOS)
+        if crop.width < out_w:
+            # Origen de baja resolución: escalado por pasos de 2x (Lanczos) + enfoque suave.
+            # No crea detalle real; lo ideal es pedir una foto de mayor resolución.
+            while crop.width * 2 < out_w:
+                crop = crop.resize((crop.width * 2, crop.height * 2), Image.LANCZOS)
+            crop = crop.resize((out_w, out_h), Image.LANCZOS)
+            crop = crop.filter(ImageFilter.UnsharpMask(radius=2.2, percent=90, threshold=2))
+        else:
+            crop = crop.resize((out_w, out_h), Image.LANCZOS)
 
         base = person["slug"] if person else "sin-asignar-" + re.sub(r"[^a-z0-9]+", "-", norm(f.stem)).strip("-")
         name = base

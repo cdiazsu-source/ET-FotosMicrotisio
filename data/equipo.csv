@@ -1,22 +1,22 @@
-﻿nombre,slug,pregrado,nivel_k_repo,area,area_fuente,en_TEAM_repo
-Lina Fernanda Sanabria Muñoz,lina-fernanda-sanabria-munoz,Contaduría Pública,0,POR CONFIRMAR,no listada en el repo,si
-David Santiago Parra Herrera,david-santiago-parra-herrera,Contaduría Pública,0,POR CONFIRMAR,no listada en el repo,si
-Brayan Santiago Maldonado Aparicio,brayan-santiago-maldonado-aparicio,Ingeniería de Sistemas,1,POR CONFIRMAR,no listada en el repo,si
-Laura Angélica Cárdenas Cely,laura-angelica-cardenas-cely,Economía,3,POR CONFIRMAR,no listada en el repo,si
-Juan David Delgado Moreno,juan-david-delgado-moreno,Economía,3,coordinacion,repo (campo a),si
-Paula Sofia Bocarejo Alberto,paula-sofia-bocarejo-alberto,Economía,3,POR CONFIRMAR,no listada en el repo,si
-Angel Stiven Gutierrez Diaz,angel-stiven-gutierrez-diaz,Economía,3,POR CONFIRMAR,no listada en el repo,si
-Jean Carlos Baquero Garcia,jean-carlos-baquero-garcia,Administración de Empresas,3,POR CONFIRMAR,no listada en el repo,si
-Diego Alejandro Garnica Mamanché,diego-alejandro-garnica-mamanche,Economía,3,POR CONFIRMAR,no listada en el repo,si
-María Fernanda Celis Mora,maria-fernanda-celis-mora,Diseño Gráfico,3,POR CONFIRMAR,no listada en el repo,si
-Camilo Alejandro Lagos Malaver,camilo-alejandro-lagos-malaver,Ingeniería de Sistemas,3,POR CONFIRMAR,no listada en el repo,si
-Diego Fernando Mellizo Pedraza,diego-fernando-mellizo-pedraza,Ingeniería de Sistemas,3,POR CONFIRMAR,no listada en el repo,si
-Nicolas Daniel Ramirez Camargo,nicolas-daniel-ramirez-camargo,Administración de Empresas,3,POR CONFIRMAR,no listada en el repo,si
-Jeferson David Anzola Grajales,jeferson-david-anzola-grajales,Economía,3,POR CONFIRMAR,no listada en el repo,si
-Joel Santiago Rodríguez Guzmán,joel-santiago-rodriguez-guzman,Economía,4,POR CONFIRMAR,no listada en el repo,si
-Sebastian Stiff Quiroga Rios,sebastian-stiff-quiroga-rios,Contaduría Pública,2,POR CONFIRMAR,no listada en el repo,si
-Ángela Lucía Fierro Aponte,angela-lucia-fierro-aponte,Economía,2,POR CONFIRMAR,no listada en el repo,si
-Diego Fernando López Abril,diego-fernando-lopez-abril,Economía,2,POR CONFIRMAR,no listada en el repo,si
-Cesar Steven Diaz Suarez,cesar-steven-diaz-suarez,Farmacia,2,POR CONFIRMAR,no listada en el repo,si
-Juan Esteban Laguna Beltrán,juan-esteban-laguna-beltran,Administración de Empresas,2,POR CONFIRMAR,no listada en el repo,si
-Yony Sebastian Chaparro Mesa,yony-sebastian-chaparro-mesa,Ingeniería de Sistemas,2,POR CONFIRMAR,no listada en el repo,si
+﻿nombre,slug,pregrado,nivel_k_repo,area,cargo,area_fuente,en_TEAM_repo
+Lina Fernanda Sanabria Muñoz,lina-fernanda-sanabria-munoz,Contaduría Pública,0,Coordinación General,Coordinador/a,indicado por el equipo,si
+David Santiago Parra Herrera,david-santiago-parra-herrera,Contaduría Pública,0,Coordinación General,Coordinador/a,indicado por el equipo,si
+Brayan Santiago Maldonado Aparicio,brayan-santiago-maldonado-aparicio,Ingeniería de Sistemas,1,Desarrollo de Software,Líder de Desarrollo,indicado por el equipo,si
+Laura Angélica Cárdenas Cely,laura-angelica-cardenas-cely,Economía,3,Virtualización,Junior,indicado por el equipo,si
+Juan David Delgado Moreno,juan-david-delgado-moreno,Economía,3,Coordinación General,Coordinador Junior,repo (campo a/r),si
+Paula Sofia Bocarejo Alberto,paula-sofia-bocarejo-alberto,Economía,3,Gestión del Conocimiento,Junior,indicado por el equipo,si
+Angel Stiven Gutierrez Diaz,angel-stiven-gutierrez-diaz,Economía,3,Virtualización,Junior,indicado por el equipo,si
+Jean Carlos Baquero Garcia,jean-carlos-baquero-garcia,Administración de Empresas,3,Estrategias Tecnológicas,Junior,indicado por el equipo,si
+Diego Alejandro Garnica Mamanché,diego-alejandro-garnica-mamanche,Economía,3,Apoyos Académicos,Junior,indicado por el equipo,si
+María Fernanda Celis Mora,maria-fernanda-celis-mora,Diseño Gráfico,3,Estrategias Tecnológicas,Junior,indicado por el equipo,si
+Camilo Alejandro Lagos Malaver,camilo-alejandro-lagos-malaver,Ingeniería de Sistemas,3,Desarrollo de Software,Junior,indicado por el equipo,si
+Diego Fernando Mellizo Pedraza,diego-fernando-mellizo-pedraza,Ingeniería de Sistemas,3,Desarrollo de Software,Junior,indicado por el equipo,si
+Nicolas Daniel Ramirez Camargo,nicolas-daniel-ramirez-camargo,Administración de Empresas,3,POR CONFIRMAR,Junior (área pendiente),pendiente,si
+Jeferson David Anzola Grajales,jeferson-david-anzola-grajales,Economía,3,Cursos Libres,Junior,indicado por el equipo,si
+Joel Santiago Rodríguez Guzmán,joel-santiago-rodriguez-guzman,Economía,4,Apoyos Académicos,Junior,indicado por el equipo,si
+Sebastian Stiff Quiroga Rios,sebastian-stiff-quiroga-rios,Contaduría Pública,2,Gestión del Conocimiento,Máster / Líder de Área,indicado por el equipo,si
+Ángela Lucía Fierro Aponte,angela-lucia-fierro-aponte,Economía,2,Apoyos Académicos,Máster / Líder de Área,indicado por el equipo,si
+Diego Fernando López Abril,diego-fernando-lopez-abril,Economía,2,Cursos Libres,Máster / Líder de Área,indicado por el equipo,si
+Cesar Steven Diaz Suarez,cesar-steven-diaz-suarez,Farmacia,2,Estrategias Tecnológicas,Máster / Líder de Área,indicado por el equipo,si
+Juan Esteban Laguna Beltrán,juan-esteban-laguna-beltran,Administración de Empresas,2,Virtualización,Máster / Líder de Área,indicado por el equipo,si
+Yony Sebastian Chaparro Mesa,yony-sebastian-chaparro-mesa,Ingeniería de Sistemas,2,Desarrollo de Software,Máster / Líder de Área,indicado por el equipo,si
