@@ -13,7 +13,7 @@
 Uso:
   python scripts/procesar_fotos.py --input input --output output/fotos_web
 """
-import argparse, csv, io, re, shutil, sys, tempfile, unicodedata
+import argparse, csv, io, re, shutil, sys, tempfile, unicodedata, zipfile
 from pathlib import Path
 
 import cv2
@@ -251,7 +251,7 @@ def main():
             im.save(prev / f"{name}.jpg", quality=80)
 
         rows.append(dict(nombre=person["nombre"] if person else "", area=person["area"] if person else "",
-                         original=f.name, final=dest.name, dimensiones=f"{out_w}x{out_h}",
+                         cargo=person.get("cargo", "") if person else "", original=f.name, final=dest.name, dimensiones=f"{out_w}x{out_h}",
                          peso_mb=f"{size / 1048576:.2f}", estado=status, notas="; ".join(notes)))
         print(f"[{status:7}] {f.name} -> {dest.name} ({size / 1048576:.2f} MB) {'; '.join(notes)}")
 
@@ -280,6 +280,25 @@ def main():
         fh.write("\n## Personas del directorio sin foto\n\n")
         fh.write("\n".join(f"- {m}" for m in missing) if missing else "Ninguna.")
         fh.write("\n")
+    # ZIP de descarga: uno con todo y uno por área (para quien administra el micrositio)
+    dl = a.output.parent / "descargas"
+    dl.mkdir(exist_ok=True)
+    for old in dl.glob("*.zip"):
+        old.unlink()
+
+    def make_zip(name, items, extras=()):
+        with zipfile.ZipFile(dl / name, "w", zipfile.ZIP_STORED) as z:
+            for r in items:
+                z.write(a.output / r["final"], r["final"])
+            for ex in extras:
+                z.write(ex, ex.name)
+
+    ok = [r for r in rows if r["final"]]
+    make_zip("fotos-equipo-uifce-todas.zip", ok, (csv_path, md))
+    for area in sorted({r["area"] for r in ok if r["area"]}):
+        slug = re.sub(r"[^a-z0-9]+", "-", norm(area)).strip("-")
+        make_zip(f"fotos-{slug}.zip", [r for r in ok if r["area"] == area])
+
     print(f"\nListo: {len(rows)} fotos. Sin foto: {len(missing)}. Reportes: {csv_path.name}, {md.name}")
 
 
