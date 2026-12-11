@@ -1,50 +1,76 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Propuesta · Fotos del equipo UIFCE por área</title>
+<title>Anuario UIFCE · Cohorte 2026-2S</title>
+<meta name="description" content="Anuario UIFCE, cohorte 2026-2S: el equipo de monitores por área.">
 <style>
-:root{--navy:#042361;--primary:#4574B9;--text:#525C76;--ok:#0F7A55;--ok-soft:#DDF4EA;--warn:#8A5A00;--warn-soft:#FFF4CC;--bad:#B42318;--bad-soft:#FDE8E5}
-*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,Segoe UI,sans-serif;color:var(--text);background:#f4f6fa}
-header{background:var(--navy);color:#fff;padding:20px 28px}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.8;font-size:.9rem}
-.bar{display:flex;gap:22px;align-items:center;padding:14px 28px;flex-wrap:wrap;font-size:.92rem}
-.bar label{display:flex;gap:6px;align-items:center;cursor:pointer}
-.bar .grp{display:flex;gap:10px;align-items:center;background:#fff;border-radius:8px;padding:6px 12px;box-shadow:0 1px 3px #0001}
-section.area{margin:0 28px 34px}
-.area-head{display:flex;align-items:center;gap:18px;padding:14px 20px;background:#fff;border-radius:10px;border-left:6px solid var(--c);box-shadow:0 1px 4px #0002;margin-bottom:16px}
-.area-head img{height:44px;max-width:62%;object-fit:contain;object-position:left}
-.area-head .n{margin-left:auto;font-size:.85rem;white-space:nowrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #0002;border-top:4px solid var(--c)}
-.ph{position:relative}
-.ph>img.foto{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#ddd}
-.stamp{display:none;position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(to top,#042361f2 35%,#04236100)}
-.stamp img{display:block;height:22px;max-width:100%;object-fit:contain;object-position:left}
-.stamp b{display:block;color:#fff;font-size:.82rem;font-weight:600;margin-top:5px}
-body.b .stamp{display:block}body.b .info img.mini{display:none}
-.info{padding:12px 14px}.info b.nm{display:block;color:var(--navy)}.info small{display:block}
-.info img.mini{display:block;height:18px;max-width:100%;object-fit:contain;object-position:left;margin-top:8px}
-.cargo{color:var(--c);font-weight:600;font-size:.82rem}
-.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.78rem;font-weight:600;margin-top:6px}
-.OK{background:var(--ok-soft);color:var(--ok)}.REVISAR{background:var(--warn-soft);color:var(--warn)}.ERROR{background:var(--bad-soft);color:var(--bad)}
-.dl{display:inline-block;margin-top:8px;padding:5px 11px;border-radius:7px;background:var(--navy);color:#fff;font-size:.82rem;font-weight:600;text-decoration:none}
-.dl:hover{background:var(--primary)}.dl.alt{background:#fff;color:var(--navy);border:1px solid var(--navy);margin:0 0 0 14px}
-.area-head .dl{margin:0 0 0 14px}.area-head .n{margin-left:auto}
-.note{color:var(--warn);font-size:.82rem;margin-top:4px}
+:root{--navy:#042361;--primary:#4574B9;--text:#525C76;--gold:#c9a24b;--paper:#faf7f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 system-ui,"Segoe UI",sans-serif;color:var(--text);background:var(--paper)}
+.serif{font-family:Georgia,"Times New Roman",serif}
+/* Portada */
+.cover{position:relative;text-align:center;color:#fff;padding:84px 24px 72px;overflow:hidden;
+ background:radial-gradient(1200px 500px at 50% -10%,#1b4a9c 0%,transparent 60%),linear-gradient(160deg,#042361,#021539)}
+.cover::before{content:"";position:absolute;inset:18px;border:1px solid #c9a24b88;border-radius:6px;pointer-events:none}
+.cover .kick{letter-spacing:.42em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+.cover h1{font-family:Georgia,serif;font-weight:700;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1;margin:18px 0 6px;letter-spacing:.02em}
+.cover .coh{display:inline-block;margin-top:14px;padding:6px 22px;border:1px solid var(--gold);color:var(--gold);border-radius:99px;letter-spacing:.2em;font-size:.95rem;font-weight:600}
+.cover p.sub{max-width:560px;margin:22px auto 0;opacity:.85}
+.cover .dl{margin-top:26px}
+.stats{display:flex;justify-content:center;gap:34px;margin-top:34px;flex-wrap:wrap}
+.stats div{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.stats b{display:block;font:700 2rem Georgia,serif;letter-spacing:0;color:#fff}
+/* Navegación */
+nav{position:sticky;top:0;z-index:5;background:#fffffff0;backdrop-filter:blur(6px);border-bottom:1px solid #e6dfcf;display:flex;gap:6px;overflow-x:auto;padding:10px 18px;justify-content:center}
+nav a{white-space:nowrap;text-decoration:none;color:var(--navy);font-size:.85rem;font-weight:600;padding:6px 13px;border-radius:99px;border:1px solid transparent}
+nav a:hover{border-color:var(--c);color:var(--c)}
+/* Secciones */
+main{max-width:1180px;margin:0 auto;padding:30px 22px 70px}
+section.area{margin-top:54px;scroll-margin-top:64px}
+.area-head{text-align:center;margin-bottom:26px}
+.area-head img{height:54px;max-width:80%;object-fit:contain}
+.area-head h2{font:700 1.7rem Georgia,serif;color:var(--navy);margin:12px 0 4px}
+.area-head .rule{width:70px;height:3px;background:var(--c);margin:10px auto;border-radius:2px}
+.area-head small{display:block;color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 22px;justify-content:center}
+.card{background:#fff;padding:10px 10px 14px;border-radius:4px;box-shadow:0 2px 10px #3a2d0f22;text-align:center;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 10px 24px #3a2d0f33}
+.card img.foto{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#e8e2d3}
+.card .nm{display:block;font:700 1.02rem Georgia,serif;color:var(--navy);margin-top:12px;line-height:1.2}
+.card .cargo{display:block;color:var(--c);font-weight:600;font-size:.8rem;letter-spacing:.04em;margin-top:4px}
+.card .get{display:inline-block;margin-top:9px;font-size:.74rem;color:var(--text);text-decoration:none;opacity:0;transition:opacity .2s}
+.card:hover .get,.card:focus-within .get{opacity:1}.card .get:hover{color:var(--navy);text-decoration:underline}
+.lead .cargo::before{content:"★ ";color:var(--gold)}
+/* Botones */
+.dl{display:inline-block;padding:8px 18px;border-radius:99px;background:var(--gold);color:#201600;font-size:.85rem;font-weight:700;text-decoration:none}
+.dl:hover{filter:brightness(1.08)}
+.dl.alt{background:transparent;color:var(--navy);border:1px solid var(--navy);padding:5px 14px;font-weight:600;margin-top:10px}
+.dl.alt:hover{background:var(--navy);color:#fff}
+footer{text-align:center;padding:34px 20px 46px;color:#fff;background:var(--navy);font-size:.9rem}
+footer b{font-family:Georgia,serif;font-size:1.1rem;display:block;color:var(--gold);margin-bottom:4px}
+/* Modo revisión (?revision) */
+.tag{display:inline-block;margin-top:6px;padding:1px 8px;border-radius:99px;font-size:.7rem;font-weight:700;background:#FFF4CC;color:#8A5A00}.tag.OK{background:#DDF4EA;color:#0F7A55}
+.tech{font-size:.7rem;display:block;margin-top:4px}
+@media(max-width:520px){.cover{padding:64px 18px 54px}.grid{grid-template-columns:repeat(2,1fr);gap:18px 12px}.card .get{opacity:1}}
+@media print{nav,.dl{display:none}.card{break-inside:avoid;box-shadow:none;border:1px solid #ddd}}
 </style></head><body>
-<header><h1>Propuesta · Equipo UIFCE agrupado por área, con su logo</h1><p id="sum"></p></header>
-<div class="bar">
- <div class="grp"><b>Variante</b>
-  <label><input type="radio" name="v" value="a" checked> A · Logo en el encabezado de cada área y miniatura en la tarjeta</label>
-  <label><input type="radio" name="v" value="b"> B · Logo como sello sobre la foto</label></div>
- <a class="dl" style="margin:0" href="descargas/fotos-equipo-uifce-todas.zip" download>⬇ Descargar todas (ZIP + mapeo)</a>
- <label><input type="checkbox" id="box"> Ver original con caja de recorte (revisión)</label>
-</div>
+<header class="cover">
+ <div class="kick">Unidad de Ingeniería · UIFCE</div>
+ <h1>Anuario UIFCE</h1>
+ <span class="coh">COHORTE 2026-2S</span>
+ <p class="sub">Las personas que hacen posible la Unidad, organizadas por área.</p>
+ <div class="stats" id="stats"></div>
+ <a class="dl" href="descargas/fotos-equipo-uifce-todas.zip" download>⬇ Descargar todas las fotos</a>
+</header>
+<nav id="nav"></nav>
 <main id="main"></main>
+<footer><b>Anuario UIFCE · Cohorte 2026-2S</b>Gracias por el trabajo de este semestre.</footer>
 <script>
 const AREAS=[
  ['Coordinación General','coordinacion','#2b6cb0'],['Apoyos Académicos','apoyos-academicos','#1f8a5b'],
  ['Cursos Libres','cursos-libres','#b8892b'],['Virtualización','virtualizacion','#6b4fc4'],
  ['Estrategias Tecnológicas','estrategias-tecnologicas','#1d9bb8'],['Desarrollo de Software','desarrollo','#0e7490'],
  ['Gestión del Conocimiento','gestion-del-conocimiento','#8a5a2b']];
+const REV=new URLSearchParams(location.search).has('revision');
 const RANK=c=>/Coordinador\/a$/.test(c)?0:/Coordinador/.test(c)?1:/Líder de Desarrollo/.test(c)?2:/Máster/.test(c)?3:4;
 function parseCSV(t){t=t.replace(/^﻿/,'');const rows=[];let r=[],c='',q=false;
 for(let i=0;i<t.length;i++){const ch=t[i];
@@ -53,26 +79,19 @@ for(let i=0;i<t.length;i++){const ch=t[i];
  else if(ch=='\n'){r.push(c);rows.push(r);r=[];c=''}else if(ch!='\r')c+=ch}
 if(c||r.length){r.push(c);rows.push(r)}
 const h=rows.shift();return rows.filter(x=>x.length==h.length).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])))}
-let data=[];
 const zs=n=>n.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-function card(d,slug){const box=document.getElementById('box').checked;
- return `<div class="card"><div class="ph"><img class="foto" src="${box?'revision/':'fotos_web/'}${encodeURIComponent(d.final)}" alt="${d.nombre}">
-  <div class="stamp"><img src="logos/${slug}-blanco.svg" alt=""><b>${d.cargo}</b></div></div>
-  <div class="info"><b class="nm">${d.nombre}</b><span class="cargo">${d.cargo}</span>
-  <img class="mini" src="logos/${slug}-azul.svg" alt="">
-  <small>${d.final} · ${d.dimensiones} · ${d.peso_mb} MB</small>
-  <span class="tag ${d.estado}">${d.estado}</span><br><a class="dl" href="fotos_web/${encodeURIComponent(d.final)}" download="${d.final}">⬇ Descargar JPG</a>${d.notas?`<div class="note">${d.notas}</div>`:''}</div></div>`}
-function render(){
- main.innerHTML=AREAS.map(([name,slug,c])=>{
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function card(d){const lead=RANK(d.cargo)<=2;
+ return `<figure class="card${lead?' lead':''}" style="margin:0"><img class="foto" loading="lazy" src="fotos_web/${encodeURIComponent(d.final)}" alt="${esc(d.nombre)}">
+ <b class="nm">${esc(d.nombre)}</b><span class="cargo">${esc(d.cargo)}</span>
+ <a class="get" href="fotos_web/${encodeURIComponent(d.final)}" download="${esc(d.final)}">⬇ Descargar foto</a>
+ ${REV?`<span class="tag ${d.estado}">${d.estado}</span><span class="tech">${esc(d.final)} · ${d.dimensiones} · ${d.peso_mb} MB${d.notas?' · '+esc(d.notas):''}</span>`:''}</figure>`}
+fetch('mapeo_fotos.csv',{cache:'no-store'}).then(r=>r.text()).then(t=>{
+ const data=parseCSV(t);const use=AREAS.filter(a=>data.some(d=>d.area==a[0]));
+ stats.innerHTML=`<div><b>${data.length}</b>personas</div><div><b>${use.length}</b>áreas</div><div><b>2026-2S</b>cohorte</div>`;
+ nav.innerHTML=use.map(([n,s,c])=>`<a href="#${s}" style="--c:${c}">${n}</a>`).join('');
+ main.innerHTML=use.map(([name,slug,c])=>{
   const ppl=data.filter(d=>d.area==name).sort((a,b)=>RANK(a.cargo)-RANK(b.cargo)||a.nombre.localeCompare(b.nombre));
-  if(!ppl.length)return '';
-  return `<section class="area" style="--c:${c}"><div class="area-head"><img src="logos/${slug}-azul.svg" alt="UIFCE · ${name}"><span class="n">${ppl.length} ${ppl.length==1?'persona':'personas'}</span><a class="dl" href="descargas/fotos-${zs(name)}.zip" download>⬇ ZIP del área</a></div>
-  <div class="grid">${ppl.map(d=>card(d,slug)).join('')}</div></section>`}).join('');
- const sin=data.filter(d=>!AREAS.some(a=>a[0]==d.area));
- if(sin.length)main.innerHTML+=`<section class="area" style="--c:#999"><div class="area-head"><b>Sin área asignada</b></div><div class="grid">${sin.map(d=>card(d,'coordinacion')).join('')}</div></section>`}
-fetch('mapeo_fotos.csv',{cache:'no-store'}).then(r=>r.text()).then(t=>{data=parseCSV(t);
- const rev=data.filter(d=>d.estado!='OK').length;
- sum.textContent=`${data.length} fotos · ${AREAS.filter(a=>data.some(d=>d.area==a[0])).length} áreas · ${rev} por revisar · JPG 3:4, ≤ 4.5 MB`;render()});
-box.onchange=render;
-document.querySelectorAll('input[name=v]').forEach(r=>r.onchange=e=>document.body.classList.toggle('b',e.target.value=='b'));
+  return `<section class="area" id="${slug}" style="--c:${c}"><div class="area-head"><img src="logos/${slug}-azul.svg" alt="UIFCE · ${name}"><h2>${name}</h2><div class="rule"></div><small>${ppl.length} ${ppl.length==1?'persona':'personas'}</small><a class="dl alt" href="descargas/fotos-${zs(name)}.zip" download>⬇ Fotos del área (ZIP)</a></div>
+  <div class="grid">${ppl.map(card).join('')}</div></section>`}).join('')});
 </script></body></html>
