@@ -37,7 +37,9 @@ section.area{margin-top:54px;scroll-margin-top:64px}
 .card img.foto{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#e8e2d3}
 .card .nm{display:block;font:700 1.02rem Georgia,serif;color:var(--navy);margin-top:12px;line-height:1.2}
 .card .cargo{display:block;color:var(--c);font-weight:600;font-size:.8rem;letter-spacing:.04em;margin-top:4px}
-.card .get{display:inline-block;margin-top:9px;font-size:.74rem;color:var(--text);text-decoration:none;opacity:0;transition:opacity .2s}
+.card .in{display:inline-flex;align-items:center;gap:5px;margin-top:8px;padding:3px 10px;border:1px solid #0a66c2;border-radius:999px;font-size:.74rem;font-weight:600;color:#0a66c2;text-decoration:none;transition:background .2s,color .2s}
+.card .in:hover,.card .in:focus-visible{background:#0a66c2;color:#fff}
+.card .get{display:block;margin-top:9px;font-size:.74rem;color:var(--text);text-decoration:none;opacity:0;transition:opacity .2s}
 .card:hover .get,.card:focus-within .get{opacity:1}.card .get:hover{color:var(--navy);text-decoration:underline}
 .lead .cargo::before{content:"★ ";color:var(--gold)}
 /* Botones */
@@ -84,6 +86,7 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 function card(d){const lead=RANK(d.cargo)<=2;
  return `<figure class="card${lead?' lead':''}" style="margin:0"><img class="foto" loading="lazy" src="fotos_web/${encodeURIComponent(d.final)}" alt="${esc(d.nombre)}">
  <b class="nm">${esc(d.nombre)}</b><span class="cargo">${esc(d.cargo)}</span>
+ ${/^https:\/\/(www\.)?linkedin\.com\//.test(d.linkedin||'')?`<a class="in" href="${esc(d.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="Perfil de LinkedIn de ${esc(d.nombre)}"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4z"/></svg> LinkedIn</a>`:''}
  <a class="get" href="fotos_web/${encodeURIComponent(d.final)}" download="${esc(d.final)}">⬇ Descargar foto</a>
  ${REV?`<span class="tag ${d.estado}">${d.estado}</span><span class="tech">${esc(d.final)} · ${d.dimensiones} · ${d.peso_mb} MB${d.notas?' · '+esc(d.notas):''}</span>`:''}</figure>`}
 fetch('mapeo_fotos.csv',{cache:'no-store'}).then(r=>r.text()).then(t=>{

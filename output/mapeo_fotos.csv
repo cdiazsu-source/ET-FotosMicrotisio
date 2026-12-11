@@ -1,22 +1,22 @@
-﻿nombre,area,cargo,original,final,dimensiones,peso_mb,estado,notas
-Angel Stiven Gutierrez Diaz,Virtualización,Junior,Angel Stiven Gutierrez Diaz.jpg,angel-stiven-gutierrez-diaz.jpg,900x1200,0.35,OK,
-Brayan Santiago Maldonado Aparicio,Desarrollo de Software,Líder de Desarrollo,Brayan Santiago Maldonado Aparicio.jpg,brayan-santiago-maldonado-aparicio.jpg,900x1200,0.34,OK,
-Camilo Alejandro Lagos Malaver,Desarrollo de Software,Junior,Camilo Alejandro Lagos Malaver.jpg,camilo-alejandro-lagos-malaver.jpg,900x1200,0.28,OK,
-Cesar Steven Diaz Suarez,Estrategias Tecnológicas,Máster / Líder de Área,Cesar Steven Diaz Suarez.nef,cesar-steven-diaz-suarez.jpg,900x1200,0.31,OK,
-David Santiago Parra Herrera,Coordinación General,Coordinador/a,David Santiago Parra Herrera.png,david-santiago-parra-herrera.jpg,900x1200,0.23,REVISAR,resolución baja (237px de ancho útil)
-Diego Alejandro Garnica Mamanché,Apoyos Académicos,Junior,Diego Alejandro Garnica Mamanché.jpg,diego-alejandro-garnica-mamanche.jpg,900x1200,0.28,OK,
-Diego Fernando López Abril,Cursos Libres,Máster / Líder de Área,Diego Fernando López Abril.jpg,diego-fernando-lopez-abril.jpg,900x1200,0.36,OK,
-Diego Fernando Mellizo Pedraza,Desarrollo de Software,Junior,Diego Fernando Mellizo Pedraza.nef,diego-fernando-mellizo-pedraza.jpg,900x1200,0.29,REVISAR,2 rostros detectados; se usó el más grande
-Jean Carlos Baquero Garcia,Estrategias Tecnológicas,Junior,Jean Carlos Baquero Garcia.jpg,jean-carlos-baquero-garcia.jpg,900x1200,0.25,OK,
-Jeferson David Anzola Grajales,Cursos Libres,Junior,Jeferson David Anzola Grajales.jpg,jeferson-david-anzola-grajales.jpg,900x1200,0.28,OK,
-Joel Santiago Rodríguez Guzmán,Apoyos Académicos,Junior,Joel Santiago Rodríguez Guzmán.jpg,joel-santiago-rodriguez-guzman.jpg,900x1200,0.30,OK,
-Juan David Delgado Moreno,Coordinación General,Coordinador Junior,Juan David Delgado Moreno.jpg,juan-david-delgado-moreno.jpg,900x1200,0.32,OK,
-Juan Esteban Laguna Beltrán,Virtualización,Máster / Líder de Área,Juan Esteban Laguna Beltrán.jpg,juan-esteban-laguna-beltran.jpg,900x1200,0.26,OK,
-Laura Angélica Cárdenas Cely,Virtualización,Junior,Laura Angélica Cárdenas Cely.jpg,laura-angelica-cardenas-cely.jpg,900x1200,0.25,OK,
-Lina Fernanda Sanabria Muñoz,Coordinación General,Coordinador/a,Lina Fernanda Sanabria Muñoz.jpg,lina-fernanda-sanabria-munoz.jpg,900x1200,0.31,OK,
-María Fernanda Celis Mora,Estrategias Tecnológicas,Junior,María Fernanda Celis Mora.jpg,maria-fernanda-celis-mora.jpg,900x1200,0.42,OK,
-Nicolas Daniel Ramirez Camargo,Cursos Libres,Junior,Nicolas Daniel Ramirez Camargo.jpg,nicolas-daniel-ramirez-camargo.jpg,900x1200,0.33,OK,
-Paula Sofia Bocarejo Alberto,Gestión del Conocimiento,Junior,Paula Sofia Bocarejo Alberto.nef,paula-sofia-bocarejo-alberto.jpg,900x1200,0.29,OK,
-Sebastian Stiff Quiroga Rios,Gestión del Conocimiento,Máster / Líder de Área,Sebastian Stiff Quiroga Rios.jpg,sebastian-stiff-quiroga-rios.jpg,900x1200,0.24,OK,
-Yony Sebastian Chaparro Mesa,Desarrollo de Software,Máster / Líder de Área,Yony Sebastian Chaparro Mesa.jpg,yony-sebastian-chaparro-mesa.jpg,900x1200,0.34,OK,
-Ángela Lucía Fierro Aponte,Apoyos Académicos,Máster / Líder de Área,Ángela Lucía Fierro Aponte.jpg,angela-lucia-fierro-aponte.jpg,900x1200,0.28,OK,
+﻿nombre,area,cargo,original,final,dimensiones,peso_mb,estado,notas,linkedin
+Angel Stiven Gutierrez Diaz,Virtualización,Junior,Angel Stiven Gutierrez Diaz.jpg,angel-stiven-gutierrez-diaz.jpg,900x1200,0.35,OK,,https://www.linkedin.com/in/angel-stiven-gutierrez-diaz
+Brayan Santiago Maldonado Aparicio,Desarrollo de Software,Líder de Desarrollo,Brayan Santiago Maldonado Aparicio.jpg,brayan-santiago-maldonado-aparicio.jpg,900x1200,0.34,OK,,https://www.linkedin.com/in/brayan-maldonado-549336276
+Camilo Alejandro Lagos Malaver,Desarrollo de Software,Junior,Camilo Alejandro Lagos Malaver.jpg,camilo-alejandro-lagos-malaver.jpg,900x1200,0.28,OK,,https://www.linkedin.com/in/camilo-alejandro-lagos-malaver
+Cesar Steven Diaz Suarez,Estrategias Tecnológicas,Máster / Líder de Área,Cesar Steven Diaz Suarez.nef,cesar-steven-diaz-suarez.jpg,900x1200,0.31,OK,,https://www.linkedin.com/in/cesar-steven-diaz-suarez-744b82250/
+David Santiago Parra Herrera,Coordinación General,Coordinador/a,David Santiago Parra Herrera.png,david-santiago-parra-herrera.jpg,900x1200,0.23,REVISAR,resolución baja (237px de ancho útil),https://www.linkedin.com/in/santiago-parra-herrera-08b277341/
+Diego Alejandro Garnica Mamanché,Apoyos Académicos,Junior,Diego Alejandro Garnica Mamanché.jpg,diego-alejandro-garnica-mamanche.jpg,900x1200,0.28,OK,,https://www.linkedin.com/in/alejandro-garnica-125a86309
+Diego Fernando López Abril,Cursos Libres,Máster / Líder de Área,Diego Fernando López Abril.jpg,diego-fernando-lopez-abril.jpg,900x1200,0.36,OK,,https://www.linkedin.com/in/diegoloabril/
+Diego Fernando Mellizo Pedraza,Desarrollo de Software,Junior,Diego Fernando Mellizo Pedraza.nef,diego-fernando-mellizo-pedraza.jpg,900x1200,0.29,REVISAR,2 rostros detectados; se usó el más grande,https://www.linkedin.com/in/diego-fernando-mellizo-pedraza-5083782b3
+Jean Carlos Baquero Garcia,Estrategias Tecnológicas,Junior,Jean Carlos Baquero Garcia.jpg,jean-carlos-baquero-garcia.jpg,900x1200,0.25,OK,,https://www.linkedin.com/in/jean-carlos-baquero-garcia-a048a33a8
+Jeferson David Anzola Grajales,Cursos Libres,Junior,Jeferson David Anzola Grajales.jpg,jeferson-david-anzola-grajales.jpg,900x1200,0.28,OK,,https://www.linkedin.com/in/jeferson-david-anzola-grajales-b55aa4375
+Joel Santiago Rodríguez Guzmán,Apoyos Académicos,Junior,Joel Santiago Rodríguez Guzmán.jpg,joel-santiago-rodriguez-guzman.jpg,900x1200,0.30,OK,,https://www.linkedin.com/in/joel-santiago-rodriguez-guzman-2b9892432/
+Juan David Delgado Moreno,Coordinación General,Coordinador Junior,Juan David Delgado Moreno.jpg,juan-david-delgado-moreno.jpg,900x1200,0.32,OK,,https://www.linkedin.com/in/juan-david-delgado-moreno-701b20412/
+Juan Esteban Laguna Beltrán,Virtualización,Máster / Líder de Área,Juan Esteban Laguna Beltrán.jpg,juan-esteban-laguna-beltran.jpg,900x1200,0.26,OK,,https://www.linkedin.com/in/juan-esteban-laguna-beltr%C3%A1n-312b4829a
+Laura Angélica Cárdenas Cely,Virtualización,Junior,Laura Angélica Cárdenas Cely.jpg,laura-angelica-cardenas-cely.jpg,900x1200,0.25,OK,,https://www.linkedin.com/in/ang%C3%A9lica-c%C3%A1rdenas-657a692b4/
+Lina Fernanda Sanabria Muñoz,Coordinación General,Coordinador/a,Lina Fernanda Sanabria Muñoz.jpg,lina-fernanda-sanabria-munoz.jpg,900x1200,0.31,OK,,https://www.linkedin.com/in/lina-fernanda-sanabria-munoz-97ab9b2a4
+María Fernanda Celis Mora,Estrategias Tecnológicas,Junior,María Fernanda Celis Mora.jpg,maria-fernanda-celis-mora.jpg,900x1200,0.42,OK,,https://www.linkedin.com/in/mar%C3%ADa-fernanda-celis-mora-673b44291/
+Nicolas Daniel Ramirez Camargo,Cursos Libres,Junior,Nicolas Daniel Ramirez Camargo.jpg,nicolas-daniel-ramirez-camargo.jpg,900x1200,0.33,OK,,https://www.linkedin.com/in/nicol%C3%A1s-daniel-ram%C3%ADrez-camargo-353836432
+Paula Sofia Bocarejo Alberto,Gestión del Conocimiento,Junior,Paula Sofia Bocarejo Alberto.nef,paula-sofia-bocarejo-alberto.jpg,900x1200,0.29,OK,,https://www.linkedin.com/in/paula-sofia-bocarejo-alberto
+Sebastian Stiff Quiroga Rios,Gestión del Conocimiento,Máster / Líder de Área,Sebastian Stiff Quiroga Rios.jpg,sebastian-stiff-quiroga-rios.jpg,900x1200,0.24,OK,,https://www.linkedin.com/in/sebastian-stiff-quiroga-rios-546aa5430/
+Yony Sebastian Chaparro Mesa,Desarrollo de Software,Máster / Líder de Área,Yony Sebastian Chaparro Mesa.jpg,yony-sebastian-chaparro-mesa.jpg,900x1200,0.34,OK,,https://www.linkedin.com/in/yony-sebastian-chaparro-mesa-7a69b8215/
+Ángela Lucía Fierro Aponte,Apoyos Académicos,Máster / Líder de Área,Ángela Lucía Fierro Aponte.jpg,angela-lucia-fierro-aponte.jpg,900x1200,0.28,OK,,https://www.linkedin.com/in/angela-lucia-fierro-aponte-992548386

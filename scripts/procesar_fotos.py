@@ -252,7 +252,8 @@ def main():
 
         rows.append(dict(nombre=person["nombre"] if person else "", area=person["area"] if person else "",
                          cargo=person.get("cargo", "") if person else "", original=f.name, final=dest.name, dimensiones=f"{out_w}x{out_h}",
-                         peso_mb=f"{size / 1048576:.2f}", estado=status, notas="; ".join(notes)))
+                         peso_mb=f"{size / 1048576:.2f}", estado=status, notas="; ".join(notes),
+                         linkedin=person.get("linkedin", "") if person else ""))
         print(f"[{status:7}] {f.name} -> {dest.name} ({size / 1048576:.2f} MB) {'; '.join(notes)}")
 
     # Reporte de cobertura
